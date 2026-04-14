@@ -1,3 +1,4 @@
+# Triggering Automated Canary Deployment - Test #3
 import os
 import random
 from flask import Flask
